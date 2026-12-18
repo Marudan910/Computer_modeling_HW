@@ -1,0 +1,14 @@
+{
+  "profile": "STANDARD",
+  "workers": 2,
+  "wall_seconds": 73.342,
+  "prior_wall_seconds": 74.253,
+  "completed_runs": 409,
+  "completed_series": 7,
+  "equal_summary_excluding_elapsed": true,
+  "equal_agent_summaries": true,
+  "backend_counts": {
+    "numba": 301,
+    "python": 108
+  }
+}

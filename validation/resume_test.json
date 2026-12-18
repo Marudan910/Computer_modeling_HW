@@ -1,0 +1,10 @@
+{
+  "profile": "FAST",
+  "interrupted_jobs": 8,
+  "reused_jobs": 8,
+  "final_jobs": 100,
+  "completed_series": 7,
+  "resume_seconds": 19.721,
+  "plan_mismatch_rejected": true,
+  "all_checkpoints_unchanged": true
+}
