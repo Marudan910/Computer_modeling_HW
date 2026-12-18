@@ -1,0 +1,11 @@
+group,replicate,agent,x,y,direction,first_highway,interruptions,regime,period,start,detected,dx,dy,local_matches,local_comparisons,phase_exponent_theoretical,local_status
+1,0,1,-210,-184,N,11024,0,classic,104,9977,11024,-2,-2,10,10,2.0,consistent
+2,0,1,0,0,N,,0,exact_cycle,4,0,4,0,0,10,10,,consistent
+2,0,2,0,0,N,,0,exact_cycle,4,0,4,0,0,10,10,,consistent
+3,0,1,-210,-184,N,11024,0,classic,104,9977,11024,-2,-2,10,10,2.0,consistent
+3,0,2,-210,-184,N,11024,0,classic,104,9977,11024,-2,-2,10,10,2.0,consistent
+3,0,3,-210,-184,N,11024,0,classic,104,9977,11024,-2,-2,10,10,2.0,consistent
+4,0,1,0,0,N,,0,exact_cycle,4,0,4,0,0,10,10,,consistent
+4,0,2,0,0,N,,0,exact_cycle,4,0,4,0,0,10,10,,consistent
+4,0,3,0,0,N,,0,exact_cycle,4,0,4,0,0,10,10,,consistent
+4,0,4,0,0,N,,0,exact_cycle,4,0,4,0,0,10,10,,consistent
